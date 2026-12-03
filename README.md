@@ -7,7 +7,8 @@ because the survey changed in the same period. I wanted every figure confirmed a
 own tables before writing a word.
 
 **Status: reconciliation gate PASSES (58 of 58 blocking checks), re-checked on 26 November 2026 against the ONS's
-25 November release: no figure revised. Tables and chart built. No article yet.**
+25 November release: no figure revised. Tables and chart built. Article published 3 December 2026:
+[A Significant Increase That Cannot Be Called a Trend](https://medium.com/@yusufismail_91982/a-significant-increase-that-cannot-be-called-a-trend-f0c5956e4cc6).**
 
 ## The ONS's assessment, which everything here is held to
 
